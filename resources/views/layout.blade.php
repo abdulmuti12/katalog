@@ -117,6 +117,7 @@ body.guest-page{min-height:100vh;background:#fff}
   td::before{content:attr(data-label);color:var(--muted);text-align:left}
 }
 </style>
+@stack('styles')
 </head>
 <body class="@guest guest-page @endguest">
 @auth
