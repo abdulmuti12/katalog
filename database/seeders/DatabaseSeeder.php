@@ -11,7 +11,7 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        foreach (['admin' => 'Admin', 'viewer' => 'Viewer'] as $role => $name) {
+        foreach ([User::ROLE_ADMIN => 'Admin', User::ROLE_VIEWER => 'Viewer'] as $role => $name) {
             User::unguarded(fn () => User::updateOrCreate(
                 ['email' => "$role@example.com"],
                 ['name' => $name, 'password' => 'password', 'role' => $role],
